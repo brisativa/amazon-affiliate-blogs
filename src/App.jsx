@@ -16,6 +16,11 @@ import holidayLightingHero from './assets/holiday_lighting_hero.png'
 import fitnessResolutionsHero from './assets/fitness_resolutions_hero.png'
 import valentinesDayHero from './assets/valentines_day_hero.png'
 import springCleaningHero from './assets/spring_cleaning_hero.png'
+import geekGiftsHero from '/geek_gifts_hero.png'
+import homeOfficeHero from '/home_office_gadgets_hero.png'
+import fitnessTechtHero from '/fitness_tech_hero.png'
+import smartKitchenHero from '/smart_kitchen_hero.png'
+import creativeGadgetsHero from '/creative_gadgets_hero.png'
 
 const blogData = [
   {
@@ -137,6 +142,66 @@ const blogData = [
     rating: 4.5,
     featured: false,
     tags: ["Spring", "Cleaning", "Organization"]
+  },
+  {
+    id: 11,
+    title: "The 5 Best Geek Gifts & Tech Gadgets for 2025",
+    description: "Find the perfect gift for the geek in your life with these cutting-edge tech gadgets and innovative devices.",
+    category: "Geek Gifts",
+    commission: "2.5-4%",
+    timing: "Year-round",
+    image: geekGiftsHero,
+    rating: 4.8,
+    featured: true,
+    tags: ["Tech", "Gadgets", "Geek Culture"]
+  },
+  {
+    id: 12,
+    title: "The 5 Best Home Office Gadgets & Productivity Tools for 2025",
+    description: "Transform your workspace with these premium home office gadgets designed for maximum productivity.",
+    category: "Home Office",
+    commission: "3-4%",
+    timing: "January, September",
+    image: homeOfficeHero,
+    rating: 4.9,
+    featured: true,
+    tags: ["Productivity", "Work From Home", "Office"]
+  },
+  {
+    id: 13,
+    title: "The 5 Best Fitness & Health Tech Gadgets for 2025",
+    description: "Achieve your fitness goals with these innovative health tech gadgets and smart fitness equipment.",
+    category: "Fitness Tech",
+    commission: "3-4%",
+    timing: "January, Summer",
+    image: fitnessTechtHero,
+    rating: 4.7,
+    featured: false,
+    tags: ["Fitness", "Health", "Wearables"]
+  },
+  {
+    id: 14,
+    title: "The 5 Best Smart Kitchen Gadgets for 2025",
+    description: "Revolutionize your cooking with these intelligent kitchen appliances and culinary innovations.",
+    category: "Smart Kitchen",
+    commission: "3.5-4.5%",
+    timing: "Black Friday, Spring",
+    image: smartKitchenHero,
+    rating: 4.8,
+    featured: false,
+    tags: ["Smart Home", "Cooking", "Innovation"]
+  },
+  {
+    id: 15,
+    title: "The 5 Best Creative Gadgets & Design Tools for 2025",
+    description: "Unleash your creativity with these professional design tools and innovative creative gadgets.",
+    category: "Creative Tools",
+    commission: "3-4%",
+    timing: "Back to School, Christmas",
+    image: creativeGadgetsHero,
+    rating: 4.7,
+    featured: false,
+    tags: ["Design", "Creativity", "Professional"]
   }
 ]
 
@@ -167,7 +232,7 @@ function App() {
             <div className="flex items-center space-x-4">
               <Badge variant="secondary" className="text-sm">
                 <TrendingUp className="w-4 h-4 mr-1" />
-                10 Active Blogs
+                15 Active Blogs
               </Badge>
               <Badge variant="outline" className="text-sm">
                 <DollarSign className="w-4 h-4 mr-1" />
@@ -382,7 +447,7 @@ function App() {
             <div>
               <h3 className="text-lg font-semibold mb-4">Performance</h3>
               <ul className="space-y-2 text-gray-400">
-                <li>10 Active Blog Posts</li>
+                <li>15 Active Blog Posts</li>
                 <li>Up to 10% Commission Rate</li>
                 <li>Seasonal Optimization</li>
                 <li>SEO Optimized Content</li>
