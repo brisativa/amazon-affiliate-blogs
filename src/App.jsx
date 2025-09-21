@@ -322,7 +322,14 @@ function App() {
                       </Badge>
                     ))}
                   </div>
-                  <Button className="w-full">
+                  <Button 
+                    className="w-full"
+                    onClick={() => {
+                      // TODO: Replace with actual blog post URLs
+                      // For now, shows placeholder - configure in src/config/affiliate-links.js
+                      alert(`Configure your affiliate links in src/config/affiliate-links.js\nBlog ID: ${blog.id}\nTitle: ${blog.title}`)
+                    }}
+                  >
                     View Blog Post
                     <ExternalLink className="w-4 h-4 ml-2" />
                   </Button>
@@ -413,7 +420,14 @@ function App() {
                       </Badge>
                     ))}
                   </div>
-                  <Button className="w-full">
+                  <Button 
+                    className="w-full"
+                    onClick={() => {
+                      // TODO: Replace with actual blog post URLs
+                      // For now, shows placeholder - configure in src/config/affiliate-links.js
+                      alert(`Configure your affiliate links in src/config/affiliate-links.js\nBlog ID: ${blog.id}\nTitle: ${blog.title}`)
+                    }}
+                  >
                     View Blog Post
                     <ExternalLink className="w-4 h-4 ml-2" />
                   </Button>
